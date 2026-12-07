@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8ddc8"/>
+      <stop offset="45%" stop-color="#f4ecdc"/>
+      <stop offset="100%" stop-color="#eaddc6"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop offset="0%" stop-color="#fff9e8" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#fff6e2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff6e2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4ecdc" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#f4ecdc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f4ecdc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mistB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6efe0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f6efe0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f6efe0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="paperNoise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="4" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.30  0 0 0 0 0.27  0 0 0 0 0.22  0 0 0 0.11 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1175" cy="205" r="185" fill="url(#moonGlow)"/>
+  <circle cx="1175" cy="205" r="64" fill="#fff8e6" opacity="0.92"/>
+
+  <!-- distant peaks -->
+  <g fill="#7c8387" opacity="0.20" filter="url(#soft)">
+    <path d="M-40 540 L110 420 L205 475 L345 330 L470 445 L590 375 L730 495 L860 390 L1000 475 L1140 350 L1280 455 L1420 365 L1560 460 L1660 410 L1660 920 L-40 920 Z"/>
+  </g>
+
+  <!-- mid range -->
+  <g fill="#596066" opacity="0.34">
+    <path d="M-40 665 L120 560 L250 620 L400 480 L525 585 L665 505 L810 615 L950 530 L1090 600 L1235 485 L1375 590 L1515 515 L1660 585 L1660 920 L-40 920 Z"/>
+  </g>
+  <path d="M400 480 Q420 510 445 528 Q470 505 500 492" fill="none" stroke="#f4ecdc" stroke-width="2" opacity="0.5"/>
+
+  <rect x="0" y="470" width="1600" height="220" fill="url(#mistA)"/>
+
+  <!-- near hills -->
+  <g fill="#343a3e" opacity="0.62">
+    <path d="M-40 790 L150 705 L320 750 L500 655 L690 755 L870 675 L1050 765 L1235 680 L1410 770 L1660 700 L1660 920 L-40 920 Z"/>
+  </g>
+  <rect x="0" y="680" width="1600" height="180" fill="url(#mistB)" opacity="0.8"/>
+
+  <!-- foreground cliff -->
+  <g fill="#22282b" opacity="0.92">
+    <path d="M-40 900 L-40 760 Q80 742 170 780 Q250 812 320 790 Q360 778 390 805 L420 900 Z"/>
+  </g>
+
+  <!-- pine on the cliff -->
+  <g stroke="#1d2325" fill="none" stroke-linecap="round">
+    <path d="M120 800 Q118 730 150 680 Q168 652 160 612" stroke-width="7"/>
+    <path d="M150 680 Q196 662 232 678" stroke-width="4"/>
+    <path d="M158 646 Q112 628 84 642" stroke-width="3.5"/>
+    <path d="M162 618 Q200 600 226 608" stroke-width="3"/>
+  </g>
+  <g fill="#1d2325" opacity="0.88">
+    <ellipse cx="232" cy="674" rx="42" ry="11" transform="rotate(-8 232 674)"/>
+    <ellipse cx="196" cy="660" rx="34" ry="9" transform="rotate(-13 196 660)"/>
+    <ellipse cx="86" cy="640" rx="38" ry="10" transform="rotate(10 86 640)"/>
+    <ellipse cx="118" cy="655" rx="28" ry="8" transform="rotate(6 118 655)"/>
+    <ellipse cx="224" cy="604" rx="34" ry="9" transform="rotate(-6 224 604)"/>
+    <ellipse cx="160" cy="608" rx="30" ry="9"/>
+  </g>
+
+  <!-- pavilion on distant ledge -->
+  <g stroke="#2b3134" fill="none" stroke-width="3" opacity="0.8">
+    <path d="M1015 612 Q1055 585 1095 612 L1085 606 Q1055 592 1025 606 Z" fill="#2b3134"/>
+    <path d="M1024 608 L1024 650 M1086 608 L1086 650 M1018 650 L1092 650"/>
+    <path d="M1038 650 L1038 628 M1072 650 L1072 628"/>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#3b4145" fill="none" stroke-width="2.4" stroke-linecap="round" opacity="0.7">
+    <path d="M880 265 q10 -9 20 0 q10 -9 20 0"/>
+    <path d="M940 310 q8 -7 16 0 q8 -7 16 0"/>
+    <path d="M825 330 q7 -6 14 0 q7 -6 14 0"/>
+  </g>
+
+  <rect width="1600" height="900" filter="url(#paperNoise)" opacity="0.55"/>
+</svg>
