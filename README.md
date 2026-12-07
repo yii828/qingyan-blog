@@ -1,6 +1,9 @@
 # 青砚阁 · 古风个人博客
 
-一个纯静态、零依赖的古风个人博客网站，可直接部署到 GitHub Pages。
+一个纯静态、零依赖的古风个人博客网站，已部署到 GitHub Pages。
+
+**线上地址：https://yii828.github.io/qingyan-blog/**
+**仓库地址：https://github.com/yii828/qingyan-blog**
 
 ## 页面结构
 
